@@ -705,7 +705,7 @@ impl<'a> Parser<'a> {
                         span: lexem.span,
                         case: ParseErrorCase::UnexpectedToken {
                             got: format!("{}", token),
-                            expected: "primary expression".to_string(),
+                            expected: "expression".to_string(),
                         },
                     });
                 }
@@ -714,7 +714,7 @@ impl<'a> Parser<'a> {
                         span: lexem.span,
                         case: ParseErrorCase::UnexpectedToken {
                             got: format!("{}", other),
-                            expected: "primary expression".to_string(),
+                            expected: "expression".to_string(),
                         },
                     });
                 }
@@ -724,7 +724,7 @@ impl<'a> Parser<'a> {
             span: self.current_span,
             case: ParseErrorCase::UnexpectedToken {
                 got: EOF.to_string(),
-                expected: "primary expression".to_string(),
+                expected: "expression".to_string(),
             },
         })
     }
