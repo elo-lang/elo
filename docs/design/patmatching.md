@@ -43,8 +43,8 @@ fn main() {
 
     let array = { xs, ys }
     for (x, y, z) in array {
-        print('\(x)')
-        print('\(y)')
+        print("\(x)")
+        print("\(y)")
     }
 }
 ```
@@ -63,9 +63,9 @@ fn foo(): int!str { ... }
 fn main() {
     match foo() {
         ok x {
-            print('ok with \(x)')
+            print("ok with \(x)")
         }
-        fail e => print('failed with \(e)')
+        fail e => print("failed with \(e)")
     }
 }
 ```
@@ -83,7 +83,7 @@ fn fetch(): str!Error { ... }
 
 fn main() {
     match fetch() {
-        ok x                => print('got: \(x)')
+        ok x                => print("got: \(x)")
         fail Error.NotFound => print('not found')
         else                => print('some other error')
     }
@@ -97,7 +97,7 @@ fn bar(): int? { ... }
 
 fn main() {
     match bar() {
-        some x => print('value is \(x)')
+        some x => print("value is \(x)")
         none => print('no value')
     }
 }
@@ -126,12 +126,10 @@ Use `else` as a catch-all for any unhandled patterns:
 
 ```
 match foo() {
-    ok x => print('ok: \(x)')
+    ok e => print("ok: \(x)")
     else => print('something else')
 }
 ```
-
-> **NOTE**: `else` must always be the last arm in a `match` block.
 
 ---
 
@@ -145,7 +143,7 @@ Use `if-match` when you only care about one specific pattern variant, without ne
 fn foo(): int!str { ... }
 
 if foo() match ok o {
-    print('ok with \(o)')
+    print("ok with \(o)")
 } else => print('something else')
 ```
 
@@ -155,8 +153,8 @@ if foo() match ok o {
 fn bar(): int? { ... }
 
 if bar() match some o {
-    print('optional is present: \(o)')
+    print("optional is present: \(o)")
 }
 ```
 
-> **NOTE**: The `else` branch in `if-match` is optional. If omitted, unmatched cases are simply skipped.
+The `else` branch in `if-match` is optional. If omitted, unmatched cases are simply skipped.
