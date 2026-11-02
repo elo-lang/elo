@@ -1,7 +1,7 @@
 ## Introduction
 
 <p align="center">
-    <img src="../assets/elo-logo-improved-contrast.png" width="400" />
+    <img src="elo-logo-improved-contrast.png" width="400" />
 </p>
 
 Elo is a compiled systems programming language for computers.

@@ -1,4 +1,4 @@
-<p align=center><img width="260" src="docs/assets/elo-icon-text-bw.png"></p>
+<p align=center><img width="260" src="docs/elo-icon-text-bw.png"></p>
 <h4 align=center><strong><em>Building software intuitively.</em></strong></h4>
 
 **Elo** is a compiled systems programming language focused on developer experience
