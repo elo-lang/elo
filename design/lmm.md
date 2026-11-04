@@ -18,8 +18,6 @@ performance and language runtime.
 **Manual memory management** gives full control but offers no safety net,
 leading to potentially unsafe scenarios.
 
-
-
 ---
 
 LMM is our attempt at creating a middle ground. A system that provides safety in the places
