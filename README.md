@@ -1,5 +1,5 @@
 <p align=center><img width="260" src="design/elo-icon-text-bw.png"></p>
-<h4 align=center><strong><em>Building software intuitively.</em></strong></h4>
+<h4 align=center><strong><em>Building software intuitively</em></strong></h4>
 
 **Elo** is a compiled systems programming language designed to stay out of your way. It gives you the performance and control of a low-level language without the friction that usually comes with it. A clean syntax, a focused standard library, and a memory model that works for you and not against you.
 
@@ -14,11 +14,9 @@ Visit our website at [elo-lang.github.io](https://elo-lang.github.io/)
 ## Highlights
 
 - **Lexical Memory Management**: automatic, deterministic memory management with no runtime overhead and no compiler wrestling
-- **Clean, expressive syntax**: Designed to be readable and writable without ceremony
+- **Clean, expressive syntax**: Designed to be readable and writable with as little friction as possible
 - **Efficient compilation**: [TCC](https://bellard.org/tcc/) backend for fast iteration, [Clang/LLVM](https://clang.llvm.org/) for high-performance, optimized releases
-- **C interoperability**: Interoperate with C libraries with as little friction as possible
-
-> **NOTE**: This language is not finished. Use this piece of software at your own risk. This software offers no warranty over itself. Read [LICENSE](./LICENSE) for more information.
+- **interoperability & compatibility with C**: Work with C libraries with almost no noise
 
 ## Documentation
 Since this project is still a work in progress, we are still working on how the language will look and feel to the user. For now, we have a simple **design documentation** (design docs) meant to showcase what we expect to have implemented for Elo.
@@ -30,22 +28,14 @@ Read the [design docs](./design/README.md).
 ### Building from source-code
 
 #### Compiler build instructions
-The compiler is implemented in [**Rust**](https://rust-lang.org/).
-You need to use [**cargo**](https://doc.rust-lang.org/stable/cargo/) to build the project.
-
-##### Dependencies
-This compiler depends on:
-- `libtcc` ([TCC](https://bellard.org/tcc/)) for fast compilation.
-- [Clang](https://clang.llvm.org/) or [MSVC](https://visualstudio.microsoft.com/vs/features/cplusplus/) compilers insalled in the system and a linker for optimized compilation.
-
-##### Build
-
-``` 
-cargo b -r
-```
+Read them [here](./rt/BUILD.md).
 
 #### Runtime library build instructions
 Read them [here](./rt/README.md).
+
+### Pre-built releases
+Elo programming language does not offer pre-built releases yet.
+Stay tuned for more soon.
 
 ---
 

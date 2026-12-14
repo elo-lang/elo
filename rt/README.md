@@ -1,32 +1,25 @@
-# rt
-Elo programming language runtime implementation
+# Elo programming language runtime
+This is the implementation of the underlying
+software that will run with the compiled Elo program you create.
+It manages program initialization, memory and special types.
 
-> **WARNING**: Elo programming language is **NOT** finished.
-> Use this at your own risk.
+## Structure
+  - **`src`**: Runtime implementation source-code, meant to be pre-compiled to a library file somewhere in your compiler installation.
+  - **`include`**: Base runtime headers, also meant to be located in the compiler's installation. Crucial for the C backend generation of Elo's compiler.
 
-This project consists of the implementation of the underlying
-software that will run with the compiled Elo program you create
-to manage program initialization, memory and special types.
+## Build instructions
 
-## How it works
+### Dependencies
+- C standard library
 
-The runtime library has this structure:
-  - **`src` folder**: Runtime implementation source-code, meant to be pre-compiled to a library file somewhere in your compiler installation.
-  - **`include` folder**: Base runtime headers, also meant to be located in the compiler's installation. Crucial for the C backend generation.
-
-The final library is `libelort.a` / `elort.lib`.
-
-## Building
-To build the library, use [`nob`](https://github.com/tsoding/nob.h).
-
-### Instructions
-Compile `nob.c` with any standard C compiler and run the build:
+### Build
+Compile `nob.c` with any modern C compiler and run the build.
 ```console
-$ cc -o nob nob.c
+$ gcc -o nob nob.c
 $ ./nob
 ```
 
-This will create the static libraries for all platforms in the `bin/` folder.
+This will create the static libraries for all supported platforms inside `bin` directory.
 
 ---
 
