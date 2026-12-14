@@ -9,9 +9,11 @@ Elo will feature [self-hosted compiler](https://en.wikipedia.org/wiki/Self-hosti
 ## Build instructions
 
 ### Dependencies
-This compiler depends on:
 - `libtcc` ([TCC](https://bellard.org/tcc/))
-- [Clang](https://clang.llvm.org/) and/or [MSVC](https://visualstudio.microsoft.com/vs/features/cplusplus/) (Visual Studio, Visual C/C++) compilers insalled in the system and a linker
+- [Clang](https://clang.llvm.org/), [GCC]() and/or [MSVC](https://visualstudio.microsoft.com/vs/features/cplusplus/) (Visual Studio, Visual C/C++) compilers installed in the system and a linker
+
+> **NOTE**: The project will build without these C compilers installed. However, during usage, it will use the embedded `tcc` compiler backend as a fallback, generating bigger and slower executables.
+> We plan to ship a stable version of Clang or GCC on pre-built releases or install routines to ensure these compilers are available for Elo.
 
 ### Build
 Use cargo to build the project for release.
