@@ -28,7 +28,7 @@ Read the [design docs](./design/README.md).
 ### Building from source-code
 
 #### Compiler build instructions
-Read them [here](./rt/BUILD.md).
+Read them [here](./BUILD.md).
 
 #### Runtime library build instructions
 Read them [here](./rt/README.md).
